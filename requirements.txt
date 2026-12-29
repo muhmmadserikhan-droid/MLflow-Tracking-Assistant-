@@ -1,0 +1,11 @@
+mlflow>=2.14
+mcp[cli]>=1.2,<2
+pandas
+matplotlib
+scikit-learn
+scipy
+optuna
+python-dotenv
+pytest
+google-genai
+streamlit
