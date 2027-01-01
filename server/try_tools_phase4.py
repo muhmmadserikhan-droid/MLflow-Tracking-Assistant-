@@ -25,4 +25,4 @@ show("4) suggest_next_experiment: accuracy, clean data only",
 show("5) suggest_next_experiment: loss (lowest is best)",
      suggest_next_experiment("runs_100", "loss"))
 show("6) error: only one run to compare", compare_runs("runs_100", names[:1]))
-show("7) error: unknown run name", plot_metric("runs_100", ["nope-0001"]))
+show("7) error: unknown run name", plot_metric("runs_100", ["nope-0001"])) 

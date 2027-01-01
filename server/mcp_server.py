@@ -39,7 +39,7 @@ load_dotenv(PROJECT_ROOT / ".env")
 logging.getLogger("mlflow").setLevel(logging.WARNING)
 mlflow.set_tracking_uri(os.getenv("MLFLOW_TRACKING_URI", "sqlite:///mlflow.db"))
 
-mcp = FastMCP("mlflow-assistant")
+mcp = FastMCP("mlflow-assistant", log_level="WARNING")   # WARNING = no noisy INFO lines in the chat
 
 # ---------------------------------------------------------------------------
 # Constants (these match what Phase 2 logged)
